@@ -1,0 +1,47 @@
+<resources>
+    <string name="app_name">Street Workout Locator</string>
+
+    <string name="title_main">Street Workout Locator</string>
+    <string name="btn_parks_list">Parks list</string>
+    <string name="btn_add_park">Add park</string>
+    <string name="btn_map">Map</string>
+    <string name="btn_settings">Settings</string>
+    <string name="title_parks_list">Parks list</string>
+    <string name="title_add_edit">Add / Edit park</string>
+    <string name="title_settings">Settings</string>
+    <string name="title_map">Map</string>
+    <string name="map_placeholder">Map will be implemented later.</string>
+    <string name="sample_park_name">Park Tivoli</string>
+    <string name="sample_equipment">Equipment: drogovi</string>
+    <string name="sample_rating">Rating: 5</string>
+    <string name="park_equipment_format">Equipment: %1$s</string>
+    <string name="park_rating_format">Rating: %1$d</string>
+    <string name="delete_title">Delete</string>
+    <string name="delete_message">Are you sure you want to delete %1$s?</string>
+    <string name="yes">Yes</string>
+    <string name="no">No</string>
+    <string name="hint_name">Name</string>
+    <string name="hint_description">Description</string>
+    <string name="hint_latitude">Latitude</string>
+    <string name="hint_longitude">Longitude</string>
+    <string name="hint_equipment">Equipment</string>
+    <string name="hint_rating">Rating (1–5)</string>
+    <string name="btn_save">Save</string>
+    <string name="error_fill_all_fields">Please fill all fields.</string>
+    <string name="error_rating_range">Rating must be between 1 and 5.</string>
+    <string name="settings_notifications">Enable notifications</string>
+    <string name="btn_test_notification">Test notification</string>
+    <string name="notif_channel_name">Training reminders</string>
+    <string name="notif_channel_desc">Notifications for training reminders</string>
+    <string name="notif_title">Time for training</string>
+    <string name="notif_text">Open the map and pick a nearby park.</string>
+    <string name="notif_title_training">Training reminder</string>
+    <string name="notif_text_training">Time for a workout. Open the map to find a park.</string>
+    <string name="notif_title_new_park">New park added</string>
+    <string name="notif_text_new_park">Park "%1$s" has been added.</string>
+    <string name="map_longpress_add_hint">Long press: adding new park…</string>
+    <string name="marker_desc_format">Equipment: %1$s\nRating: %2$d</string>
+    <string name="sample_park_ljubljana_name">Park Ljubljana</string>
+    <string name="sample_park_ljubljana_desc">Street workout park v Ljubljani</string>
+    <string name="sample_park_ljubljana_equipment">pull up bar, dips</string>
+</resources>
