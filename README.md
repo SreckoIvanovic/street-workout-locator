@@ -3,6 +3,9 @@
 Street Workout Locator je Android aplikacija namenjena iskanju in prikazu street workout parkov na zemljevidu.
 Uporabnik lahko pregleda bližnje parke, doda nove lokacije in prejema opomnike za trening.
 
+Projekt je nastal pri predmetu na UM FERI med oktobrom 2025 in februarjem 2026. Na GitHub je bil naložen pozneje,
+datoteko po datoteko, zato so datumi commitov okvirni.
+
 ## Namen aplikacije
 - prikaz street workout parkov na zemljevidu
 - dodajanje novih parkov (ime, opis, GPS koordinate, oprema)
